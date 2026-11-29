@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "fuente": "BALAS-Y-ESTRELLAS-XML-depurado-v8.xml; recursos verificados contra XML original",
   "imagenes": [
     {
@@ -1088,6 +1088,466 @@
         "ficha": "fichas/himes.json"
       },
       "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-literarios--hardboiled",
+      "titulo": "Hardboiled",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "hardboiled"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUTFI86jmlr0Cv2AV7jsiaaxyRKp5R-pgFhIkl0L0woQ0W7GMAr98dbFvShHVJ8ROQ9OCjwYFscQ76-tQTUorZYgSAdbd0YIIpaum0itzbivlaR2Mq93GV1oC5WqEhQiPMUiurmZoUoc3RTYLW0VuGhtKLCpi7DUFhrVhSy1MvvAhxqMdluyRpTpzkKHs/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--whodunit",
+      "titulo": "Whodunit · Novela de enigma",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "whodunit"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSEj0DaSLNZhJr0t0GD9BGFJZumvIYCNRf5d6LhOOsFYsz7RKmJRGhHc0b7WHXAj68IRwqgITK6_eECbRM1oK9CdV66uGAGvnVIr-WtwwbuJtpEDRQs6AccfIP07S2wY7MA6Pmztj72P9WLSwxc-T83_5Gtr-fMkTOZjtMSCDBiOz_2haBC1jUfA4GRvM/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--cozy-crime",
+      "titulo": "Cozy Crime",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "cozy-crime"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjm58-Eg61-HMs_-TyhdShglyipcYLVdD5RjWPBRY2U-brh-2KPqweu0Wo7oh-KCgU57evdMAhbtHYLzusnv0I6S2t2nb288dnqvJpRVtMXAD0khtR59rNzbdYtYd428UPLhB_b8FhVL6iNFxCyThsITf1Evht2aUWIrIe25ZTFctbvLqnGfBRNp5QjhpM/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--police-procedural",
+      "titulo": "Police Procedural",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "police-procedural"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7nussD9-XQ0N85pHa2OKs22V5fbw8qPPhM9beK1d5DHa3vjj0XJP5YehBS0aUEq-dIyteaRWrAMCwrBIuY7Wf2clbUqweh1iFDwuORJ760CPsUXbT7SGVE3JbDc-atCYdyK0OdfvbID3KbLK6-IQpHwAgArfk4Q48HAJXlxzruVl6YcdcqZQy78Kyd6U/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--crook-story",
+      "titulo": "Crook Story",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "crook-story"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4rPQV355l2jg2Vzcx6wy7DWK7UNheAqnToGgfjRETehOIgHDick05YfAA7ctQ6_lB_hJXS1XHg0f3fvozpFWUNIpHxzABWVtPaRv_sTq0owf_mMIADTwQ_sMAQtw1bDk7pAqYz0R7FP4jON6lXWFYeA91CV2TLLIMx0XQAMnHj09dtu047aJXoJMLPd0/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--heist",
+      "titulo": "Heist Fiction",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "heist"
+      },
+      "derechos": "pendiente de documentar",
+      "archivo": "generos-literarios/heist.webp",
+      "estado": "alojado",
+      "formato": "webp",
+      "bytes": 8272,
+      "git_blob_sha": "096aaed2e5290a378f0111927a933deb28709f3c"
+    },
+    {
+      "id": "generos-literarios--psychological-thriller",
+      "titulo": "Psychological Thriller",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "psychological-thriller"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXmCqZIcMCfSUUgcY5tUu0VEpcJBKS0sQuJb-OZrclIKz-PNKb_nzfVsmhedWNMaV2WlAQBgBS2t_eOSyUl7VDIfKNXqgq10ZMS1xI5eob4tnE270tmhVIq7SfAWV2k6Hv33GojGcDDEM3lv7GLZ_YmHhxqGhgOfVJHHIzuzFzLC1FBKMrmxkpTXHdlhM/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--domestic-noir",
+      "titulo": "Domestic Noir",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "domestic-noir"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiToPTXwN6EJ5syl8L8cf0OXjFgSQ2lTeYkn6ekDvA2fzb_GyPXhy90OrK45fmpaeDDr-zv66sOFB9C9h4p4VsIJ5VvYiuvIthQUB7fhd1NEmuD9IvwWGo8cM-w4BQpv2sfhiCtuBi8FOW_eqs7g2DYOlMF6xEGqONzmLOT87Axkby_keWY1KWyZL1ni7E/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--crime-thriller",
+      "titulo": "Crime Thriller",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "crime-thriller"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6mZSjOJUNWDuvvVt38fBCPkzmMWoK2yXYPNb_-qHJ2IgWcBORxjNUpBeOlaCd6TERzx64CKjq2FgNub6f_7g9i5-a8ywrBvTxJsY1jFoDA0-Bp0t0e3basiLnJpVWx6BhrYAeLzYBDtedTS2LGH4ogvIhsw1IlNffivAji_GQU8DkmfEtQBhkS_jOBvY/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--tartan-noir",
+      "titulo": "Tartan Noir",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "tartan-noir"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8hpa2oh2rhaJphRrfsRZMiwQOr4sQOpBgZZzHDHX9deD4DE3i30EIQnWeKaXA2oO2V15ercrkAHqq_7ex9PuITnDAsdyaUh6ghxh7xMp5ux0CEAvfZSy1QBjQ4jQ2zLqX0Vf9cOYuwHd4MTyggPbRDjxeZ42YXj6piMDc9s0IiRaaRyUzxN5g-BU73us/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--rural-noir",
+      "titulo": "Rural Noir",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "rural-noir"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieu5XxcM8c1S3jVSPuKwU6m9yzfWiC7S4_MVACAkiWF4cxp5LfnrFPfFhuL7mqziHuwDWw-u6RW1dZjLqJ4ZqMXz3YJhHQnddbUkCunmBvw5AYY5rcV-lYdp6xCYMyAdzTSRVJeNFlW46RGg7oklJkQAQTnmpvmZQDzHBVNLu3_oNekcvo6biEma_IXlA/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--meta-noir",
+      "titulo": "Meta-Noir",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "meta-noir"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxjF_wKyoyVWYyI1wQhwy95xI4T2XW4D4PbZBJEoCJ93ZygvfRvwGFSk8WOvXYp2Xrnnd_U-vyqrU520MuACxAots-uJP3JfscgKBBvquCPYLkWC_PshF4XsAhAo8VIwYEU8jE4pt4X5s0NuqaQDmpPTrRqCjAvxuC1Z3R6WFs0yaAA9fGzo76opimqjo/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--weird-noir",
+      "titulo": "Weird Noir",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "weird-noir"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCojW5re4r0RYO4JldSfRShYUTTUsdAv31aDlyQaGDG1S_m4JRbtYY1_3u0AiHfP_4QVlrheEzqaBpGVlHWaNFDA9IpzDdnvEDwZpehlQeSha715qZl8yP8MzKGrtpcOdQ3xiL6B_UHivgpP_lGTmh8Hh-BY0JXo8wY07i-cLJ9SJe0teEOSW_ECHTM1c/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-literarios--spy-fiction",
+      "titulo": "Spy Fiction",
+      "categoria": "generos-literarios",
+      "usos": [
+        "BIBLIOTECA NEGRA"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "biblioteca-negra/generos.json",
+        "id": "spy-fiction"
+      },
+      "derechos": "pendiente de documentar",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxejAKYTbuA4vOHel6yVU0V46mtMXCa4B1yMkpiE440tNiQQ41NW7e6qsDUKrxaxVK-hIm3ZMfB1O669npKpT3Wf0jUZHHRa_ra7D_vCKXuq3d_sYARBGvUTuaFnXkeJBKAKKUrA_Tr0ZH-2euPAoD6Ayc_nH5GYPHUQn0IE4zEgEwF4g0RJcyy8NgnSo/s1600/image.webp",
+      "estado": "referencia_externa"
+    },
+    {
+      "id": "generos-cine--cine-negro-clasico",
+      "titulo": "Cine negro clásico",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAQOPJS_CWwMA4f8dahrIJH6DHIzM-RlpPGMDGvOegKZihFf69sAaYvP5g4KtrvFzkVTFWfSsPv6NwlC9HQq_K_7018CXw4-zQcaW-txhHVXYJPMVg1CWIbfrL-pyWqJQse-6n3VBP2zojIb5ZqQKYbACxytUEu2_urmL9_jBFKaPHBdYcf-uVnQhb_fY/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--policiaco",
+      "titulo": "Policíaco",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPxgBjY_rrIf9gV8vPSMODxN5s6V52wr4W8xO6cxKxDTWGr3F8k1QJUd0qYmKMQsnfOWnZ3Orq9Buk7f3mLRb5jWPlRSJ0Bs9tce3HrrYzm2PkfneqCNuwO2k2nRGEb1xDvEvolfZeNVp3VXFl8yoWMK_CP7ftC9D7yh7M486i-jMY6hX7SgHn4CrV69E/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--detectives",
+      "titulo": "Cine de detectives",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_wWcV8Ug-o6U-v2OL3fJAlXlaX6__yTMEzJvHlulZcCFRpAgqu5brjaMlrq1yhCNGYVk2Em822nsKDBkbtjIQRXJtoAw0zuPIyLy-5yR2umkIph2COR9PzRr3Hsa1P6NuKER5BQY6MitJq-Qt295EfVZPrUwYTOG8I2AiWmww9ZoIs5qX3AAhrJoclw4/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--thriller-criminal",
+      "titulo": "Thriller criminal",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNEIDsA2JjeNtTKX0wNZF3NCz7Peu31heuVyXgHC7kQTUrNgUcBQn3njAsBkayWRlSy5qPwbooIexOKHjPAZdaklgUzQFXKcffpZgi6KMFEJoCk7EPvUr29OlYmjQY42txvjmHvNdBXvvS4uYnG8V3DlShxE9DbcHFsF0PSpp2uL6pdxYu_TLgeyNe-p8/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--neo-noir",
+      "titulo": "Neo-noir",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivA8a1j0iJ85JWKYPh5QBfdWaFzhVYMwwRJsZqbCujyVRLiqZovgHMre2d3vLfTJD0UW8Hp-9a1dfnwPPzMYa62HzsC6UcQ32OgEdko1TSYmgdUu19cm2mRX-Sfi4IrRpfUwRwWBlurXUAAs2HdFCG4oHZED0Ld4gPQPgLjUC9ydNpfGTr-DVJx-RiAOc/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--gansteres",
+      "titulo": "Gánsteres",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIkPEcl2lDu73pICX7GC-ZdIit5pKPSBp2YeyHzppUrnDvQthEBP5A7K07tqPp_isProkIzyFcJaUcJarFgSe62dkMhqfpIxkdkdGepCHVl7zvqEhWokXwmdZTApUJSSULL8AoM-x_Z6ko7zvPPtqXWazvHgJ7rhDaz_jKnRVD6Sa8fxoZHVI2ZjL_9XE/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--atracos",
+      "titulo": "Cine de atracos",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE-S-4MBCUKfpvFMsK2x69rscfbjEC8kDzP5vCqBCieckD4xFdmtPuiWwd5Iz2c9kusepHRMLIWUJ2PwFashdQFddkdwggsJrOxd8SfbQC9brhglocWq5auQIwcqtzipOMRejjnzCpaKduPk6LWAuJISUDFtuhPj9JRIZf6jsFXirO0hG-n8RFtE_qKas/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--espias",
+      "titulo": "Cine de espías",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio8u16XcW2cEOqbFWpsx63yVO5WYWYvsPP20UREUIt5ryv68i6K4EStf52geGpmJnSoOrUhA_UaGm4NOiSlqGmH670Y3iF5EPQBcu4PQVDJNemOUR33rDbdGtjdWBGvSgjrqiuPPz2q8_iaM7Jcixs1GF6DK2zpSp9NFLDszJe7GmMe9EZ6-ZfcjQXUIU/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--comedia-negra",
+      "titulo": "Comedia negra",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgitPMc81nfbc_rQIlYpiVeLsvRttiBpDLW8fikhwA_5PRIru43bjW8vlobC9xFRQSOHKBf8QZsm4bKo5xtaKfbJ-n7wAOjWsSKuR8HSs6_s6xJrLcoE5-Am37mNsua21MBsnU1LJALsp33aVEKBktQ7FKtM8DxdOVcuMuvbH_2RZGHumlLgIpEYuHIpLc/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "no se pudo recuperar la vista previa; enlace presente en página",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--drama-judicial",
+      "titulo": "Drama judicial",
+      "categoria": "generos-cine",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxx0fvdFDsSQnrzoQ_x9BnFUoxn3Bn4IXV2bnIZl62_2dsTN9VU_nMeXGkIIGv-1nC9hFdiBVzBAwTdSCA35iXmM_Hp6XLOFOsJMootfrWFoRT4A2hrkEZRCI42Rrc76Gp595mln4pXyrai72ac1hrLpsczOmp0dAFl2_P9QmsLJ5c08t-pZIFu5jX2rM/s1600/image.jpeg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "vista previa accesible 2026-11-29",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "identidad--filmoteca-cabecera",
+      "titulo": "Cabecera de Filmoteca Noir",
+      "categoria": "identidad",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9iCOvBpfuYIFlmDhLFuOdmIx61a46pGpxpsw1Q0-pKzKwTP67koutLc0eBytf0zEmOP0PDu-7DF_xbhTqhKcrWJPQC5-wYHDyW0GLbNaEAEJjpdM3sutpnOX4fIQJtLLSrqes6i4e7GSgE3_nDg9GUWr-2JMEC3Xh0TVC-uLKOgEfErjeXatxhgSDMm89/s1600/cabecera%20filmoteca.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "FILMOTECA NOIR"
+      ],
+      "fuente": {
+        "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html"
+      },
+      "verificacion": "no se pudo recuperar la vista previa; enlace presente en página",
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--atracos-svg",
+      "titulo": "Cine de atracos · variante SVG",
+      "categoria": "generos-cine",
+      "archivo": "generos-cine/variantes/atracos.svg",
+      "estado": "alojado",
+      "formato": "svg",
+      "git_blob_sha": "3e4ce103486601cf2f9494393cfa2af8b316e3b0",
+      "usos": [
+        "FILMOTECA NOIR · variante no activa"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/filmoteca-noir",
+        "archivo": "assets/generos/atracos.svg"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--comedia-negra-svg",
+      "titulo": "Comedia negra · variante SVG",
+      "categoria": "generos-cine",
+      "archivo": "generos-cine/variantes/comedia-negra.svg",
+      "estado": "alojado",
+      "formato": "svg",
+      "git_blob_sha": "8562e827d06f24cd79a6e183e9092c0d02e44abd",
+      "usos": [
+        "FILMOTECA NOIR · variante no activa"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/filmoteca-noir",
+        "archivo": "assets/generos/comedia-negra.svg"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--detectives-svg",
+      "titulo": "Cine de detectives · variante SVG",
+      "categoria": "generos-cine",
+      "archivo": "generos-cine/variantes/detectives.svg",
+      "estado": "alojado",
+      "formato": "svg",
+      "git_blob_sha": "eeb92ffa6ca7044f1166899b528f04caf68a7e13",
+      "usos": [
+        "FILMOTECA NOIR · variante no activa"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/filmoteca-noir",
+        "archivo": "assets/generos/detectives.svg"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "generos-cine--espias-svg",
+      "titulo": "Cine de espías · variante SVG",
+      "categoria": "generos-cine",
+      "archivo": "generos-cine/variantes/espias.svg",
+      "estado": "alojado",
+      "formato": "svg",
+      "git_blob_sha": "9bfe4bb9c95011825b7baf8413adc3918019f168",
+      "usos": [
+        "FILMOTECA NOIR · variante no activa"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/filmoteca-noir",
+        "archivo": "assets/generos/espias.svg"
+      },
+      "derechos": "pendiente de documentar"
     }
   ],
   "fuente_maestros": {
@@ -1234,5 +1694,16 @@
     }
   ],
   "duplicidades_url": [],
-  "nota": "Referencias externas inventariadas sin descarga ni verificación visual; coincidencias por URL normalizada, no por contenido binario. Los retratos y las ilustraciones de un mismo sujeto pueden ser distintos."
+  "nota": "Referencias externas inventariadas sin descarga ni verificación visual; coincidencias por URL normalizada, no por contenido binario. Los retratos y las ilustraciones de un mismo sujeto pueden ser distintos.",
+  "fuente_generos": {
+    "biblioteca": {
+      "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+      "archivo": "biblioteca-negra/generos.json",
+      "sha": "a9a1ec8f41c9b1b018c288a8206ed0ba713f9117"
+    },
+    "filmoteca": {
+      "pagina": "https://balasyestrellas.blogspot.com/p/las-mejores-peliculas-de-cine-negro-y.html",
+      "repositorio": "davidrubiosanchez76-bot/filmoteca-noir"
+    }
+  }
 }

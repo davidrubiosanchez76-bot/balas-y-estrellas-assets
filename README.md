@@ -1,6 +1,6 @@
 # Archivo gráfico de BALAS Y ESTRELLAS
 
-Inventario V2: 15 imágenes WebP alojadas sin recompresión y 49 referencias externas (21 de recomendaciones y 28 nuevos retratos de Maestros del Crimen). El índice de Maestros incluye 55 autores, de los cuales 27 carecen de retrato. Descarga física de referencias y derechos de uso pendientes; no se concede licencia general sobre imágenes de terceros.
+Inventario V3: 93 recursos, 20 archivos alojados y 73 referencias externas. Se incorporan 14 géneros literarios (Heist Fiction extraído sin recompresión), 10 ilustraciones activas de géneros cinematográficos, cabecera de Filmoteca Noir y 4 variantes SVG conservadas. El índice incluye 27 autores sin retrato. Derechos pendientes de documentar; no se concede licencia general sobre imágenes de terceros.
 
 ## Estructura
 
@@ -10,6 +10,8 @@ Inventario V2: 15 imágenes WebP alojadas sin recompresión y 49 referencias ext
 - `autores`: retratos inventariados en el JSON; carpeta física pendiente de migración.
 - `recursos-editoriales/`: Enrédate.
 - `articulos/`: ilustraciones específicas.
+- `generos-literarios/`: ilustraciones de Biblioteca Negra.
+- `generos-cine/variantes/`: cuatro SVG del repositorio Filmoteca Noir; las ilustraciones activas de la página siguen referenciadas a Blogger.
 - `indice-imagenes.json`: inventario de recursos, dimensiones, huellas SHA-256 de originales alojados, usos y autores sin retrato.
 - `catalogo.html`: catálogo visual descargable; se puede abrir localmente.
 
