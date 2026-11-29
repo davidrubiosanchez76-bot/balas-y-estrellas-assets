@@ -24,3 +24,7 @@ Las imágenes se pueden consultar por `https://raw.githubusercontent.com/davidru
 3. Verificar URL, MIME y visualización antes de sustituir referencias en Blogger.
 4. Migrar por grupos con copia de seguridad y pruebas en ordenador y móvil.
 5. Mantener la plantilla V8 sin cambios hasta validar el alojamiento.
+
+## Gestor gráfico
+
+Descargar `gestor.html` mediante **Download raw file** en GitHub y abrirlo en el navegador. Incluye el inventario V3 y consulta el índice actualizado al arrancar. Permite buscar, filtrar, copiar URL/HTML, marcar favoritos, registrar referencias y editar metadatos localmente. Exportar `archivo-grafico-cambios.json` para revisar e incorporar al repositorio. No sube archivos ni modifica Blogger automáticamente; no necesita GitHub Pages. Las miniaturas externas dependen de sus servidores.
