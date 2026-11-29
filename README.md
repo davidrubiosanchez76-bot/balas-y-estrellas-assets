@@ -1,15 +1,16 @@
 # Archivo gráfico de BALAS Y ESTRELLAS
 
-Inventario inicial: 15 imágenes WebP alojadas sin recompresión y verificadas con el identificador Git del archivo original; 21 referencias externas del motor de recomendaciones, todavía alojadas en Blogger. Derechos y procedencias pendientes de documentación; no se concede licencia general sobre imágenes de terceros.
+Inventario V2: 15 imágenes WebP alojadas sin recompresión y 49 referencias externas (21 de recomendaciones y 28 nuevos retratos de Maestros del Crimen). El índice de Maestros incluye 55 autores, de los cuales 27 carecen de retrato. Descarga física de referencias y derechos de uso pendientes; no se concede licencia general sobre imágenes de terceros.
 
 ## Estructura
 
 - `identidad/`: cabecera.
 - `portada/`: ilustraciones y rótulos.
-- `personajes-noir/`: avatar heredado y futuras incorporaciones.
+- `personajes-noir/`: avatar heredado y referencias a personajes de recomendaciones.
+- `autores`: retratos inventariados en el JSON; carpeta física pendiente de migración.
 - `recursos-editoriales/`: Enrédate.
 - `articulos/`: ilustraciones específicas.
-- `indice-imagenes.json`: inventario de recursos, dimensiones, huellas SHA-256 y usos.
+- `indice-imagenes.json`: inventario de recursos, dimensiones, huellas SHA-256 de originales alojados, usos y autores sin retrato.
 - `catalogo.html`: catálogo visual descargable; se puede abrir localmente.
 
 Las imágenes se pueden consultar por `https://raw.githubusercontent.com/davidrubiosanchez76-bot/balas-y-estrellas-assets/main/` seguido de la ruta. No hace falta habilitar GitHub Pages. Alternativa: jsDelivr, pendiente de comprobar.

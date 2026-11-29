@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "fuente": "BALAS-Y-ESTRELLAS-XML-depurado-v8.xml; recursos verificados contra XML original",
   "imagenes": [
     {
@@ -612,6 +612,627 @@
         "otros"
       ],
       "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--chandler",
+      "titulo": "Raymond Chandler",
+      "categoria": "autores",
+      "autor_mc": "chandler",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6k7P5wp_21aYxRb7pFwN8wZntltX_prS3NE_xfaU3nzKF4zKgE_PsX4z7EAmYiphwKoraODINN6fOciqjKK2dFI2O834th2FoBaEziIGkozBsj7-_eLKWNHXdndUNRGhpRbHDtySj-oY5oswTGpoHHOcYJx7uqBBR2lzQbNr6XQVTOgv95zYR-VdBmFc/s320/chandler.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/chandler.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--christie",
+      "titulo": "Agatha Christie",
+      "categoria": "autores",
+      "autor_mc": "christie",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0XjR9IUZbQXD3OG4w5tpi1jQYhGnPaIWIPzLOi8jGRfEZm-sP5bWUwZP9q4uuZltAd56i-UCSumR8kHkYKUlWusRj6AhwyTGZr-TVYq4m4Oj0AIXWz5V33E-Rr6bpvwzawpG5JXg976wahubbU84QHzGCOxF9tkk-go2ir_Yt8kahHTymtgFN78EIuOo/s320/agatha%20christie.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/christie.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--simenon",
+      "titulo": "Georges Simenon",
+      "categoria": "autores",
+      "autor_mc": "simenon",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPlONpaza6gjRnA0BrDYeQr2cw0tORrfIJqy87W-FQ3yQyIUYH4Uw6HhxhjRyvAVueU6zAIvVgE-TLb4YRxSR6gpup80b4KNnnImc3OulczarkQJSLMN5xMSdNL9-b4YZEI4zjAjGXCe07VgjiQyR-zTIuUZw09-RpXzgpg4SwE3LfTGZnXk3oqUGCAR8/s320/GEORGE%20SIMENON.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/simenon.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--thompson",
+      "titulo": "Jim Thompson",
+      "categoria": "autores",
+      "autor_mc": "thompson",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdSC9PSPe9Dw89nEsza5NZlhraNPGh1pz8_CwTMZJU4YSgYUDUZ_6uULS6PhAznF3mA1t0L14bOuURjtaVroNFMvJWmWy3UPL3-Vz3rBmzGiYCIf31GKyRQArcmeG4pwoEEjZofzVc8TCC2wZocY7x5qr6kJQE8ZmvB3H5fm7JEGs8oywOMzuMk3TYTXc/s320/Jim_Thompson_retrato_noir.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/thompson.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--harris",
+      "titulo": "Thomas Harris",
+      "categoria": "autores",
+      "autor_mc": "harris",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9f-StlaJ2NPuBnnLd-ZePBS_Bt6TVigMrnfoCFCWnLONTDQDkIkB3ZXCuTFJeAu80tj9sOTAonR7-tPph9Ok3NXpemfPcb46l7AkxnjdA8YOGkErqugE0yQXii1nQlML86NDyoNpfCuyuDWh4ijkf0i8_Jdy2RHI14BFGdVODbE4OsmcUK5FKjdV2fYk/s320/THOMAS%20HARRIS.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/harris.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--daly",
+      "titulo": "Carroll John Daly",
+      "categoria": "autores",
+      "autor_mc": "daly",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4wF42mOmDoj9PKhtszFQbAIhu5IbwgY0EDM725RIxmDJkA-oR66S_il391V6eEiqMkSgfKf-uBlsM_O0PoQYzTtldGtWBo9c73bsbdet77MmIbsDiHLP3YHxCo3qSux8NW2Uy-X5Pn0fiGYLEkIEcBggoYB-7mN3YaBPMy8q1CvobCAvsSlqTC_J8V1o/s320/carroll-john-daly.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/daly.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--gaboriau",
+      "titulo": "Émile Gaboriau",
+      "categoria": "autores",
+      "autor_mc": "gaboriau",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-fjN03J2MrafOJeoClKU6gcjiMgmFquuSWhpIUflgECltG2JGNHFPeJM1KZ34luYOArQAIAcnnF9CkTXpzl0sE7XSykVa5QeXs3Hk8eeyntC5TF4wb6jcXPpj31hVMtTr2cgxlNSpjqmoXyqIMZbsZhU3tivi9nCp9AI_Nil0v3y0Ac38V4ZFbShbpDo/s320/emile%20gaboiau.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/gaboriau.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--collins",
+      "titulo": "Wilkie Collins",
+      "categoria": "autores",
+      "autor_mc": "collins",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXFPg2huh7ABKjKZdsb9voh9B0fyRgtJNGE7RCyo9ewlm2tU21lhfzUYCMxouTI3Yk11cphh68p5A_JEIOpz-PWzjV2idgF-_eLLL4PSGietuVtgpSPgIJ8sc3ZO-p9DmOVhsRb9NQ63-mdKYzaoMejDj15JJa4Lr6aOFAkIQ7CoTcSA-YamO8ntKViBY/s320/Wilkie-Collins.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/collins.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--green",
+      "titulo": "Anna Katharine Green",
+      "categoria": "autores",
+      "autor_mc": "green",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrRrhqExpGKg7Fx8mQOYx7YpztbDi3wvs9M5C1d8RF1cHo5kHOUaD2i3wTRzV32koXC1v4SeSZMXD3jOTBB1OnXz8dYEeWwUe1nsdQNLfc8F6mMGWug-gC1x5CJ0Dy7zB2SlDNwRm-4ryBYCXbC-nXBFqp_ZQEdWsps3i820OowdRxax7SdTUzBLoUHu8/s320/Anna-Katharine-Green.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/green.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--hume",
+      "titulo": "Fergus Hume",
+      "categoria": "autores",
+      "autor_mc": "hume",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfWLNed9brhkOJIgbRYRREeGMHVlA0SEtl8rq9pKHpnK3lhZOD5LFpCJuaZZbZ-DdR4lhuNx4ASC_WJnqya0DrPrjSHH4ilrYEHZZV6Mfjy5iMGO4hCErtj_BAmVswS4kYRUdmZDw__XBKKqJNILzvoBi5JCmoh3t3AwoQdgGabEE8je0QIuOUYZWZ5J4/s320/Fergus_Hume.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/hume.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--conan-doyle",
+      "titulo": "Arthur Conan Doyle",
+      "categoria": "autores",
+      "autor_mc": "conan-doyle",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOTQWNDgF5kJ3OOSsT4EIQ1eHXGEFkT-hWFhXUt8rrCZMKflJ4HRI409bKXREyctGijc97JLa_Y90i51Uh9GGNxy8pi2qlEiHpKg1pno4yYPtghV5v1iomiam_mT7X4wY0MYuJcIFbSzjTPT8GqcBdAgo-ykDeJAJ8OkxP426yY1SIKUsGy8k4p4zZLNM/s320/conandoyle.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/conan-doyle.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--leroux",
+      "titulo": "Gaston Leroux",
+      "categoria": "autores",
+      "autor_mc": "leroux",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuyXxMd9Mas3GL29mWui_iZHtlt4Bf9SyDAJMO38MjBQsnTwpLq-H4h8cLiZwSPnAE3sz49UNa3aoW9y6Pr68vDEbrm5RoVIGHUENcVPZ4IhZft3KhCmjd1YoGPnZMcLdmnsLcg5SXqFbwKPB100C7P4F9VIbeZlJRxoF_FN7eH5S2eCTkJUsBrFchUfk/s320/GASTON%20LEROUX.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/leroux.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--sayers",
+      "titulo": "Dorothy L. Sayers",
+      "categoria": "autores",
+      "autor_mc": "sayers",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidj7rTBJDc8f7UvTW8w2OcBuiL87HNvUOZ6xlx8151zxRNJ5tkgYB64ZJ__D9EU93ijC9_3zuxT3bFqcxh0tUqoNRs1XnUZf5_0xEvxROXO39E0ADcEVgPmkA7LPeQCcjO38gT3N19K8vEXxl9NQnUS9U_KbP7FUB9OOQZtIjsJ2oxmhyphenhyphenbXcopl6nVf7s/s320/dorothysayers.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/sayers.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--hammett",
+      "titulo": "Dashiell Hammett",
+      "categoria": "autores",
+      "autor_mc": "hammett",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggzjiPCAtT0Ue3MMwiJi8tcEXPcwfp01wZhevGCCuFjrY9djYrGV_DLu5dCWUvLBOySuQZxfSF7HMFkQqJIZaSKafbl-gnnHv1ut__bxBefhoabYr3fkap2lCD_4NRrBptnURcCswD1ZrivOrbSAAi2UYCqc-TaP9sMQNq3dD275VIsk2Lb2mMyit3QZY/s320/hammett.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/hammett.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--carr",
+      "titulo": "John Dickson Carr",
+      "categoria": "autores",
+      "autor_mc": "carr",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqtZnLIv1iDk-kLy1FONuneZSNwBrL9Dt2CECgnuGikL0vkE4qTIf7qiKrAoBp-NTVTrmNMqGOtDCtq6mm_a_E4SXMjHi7liJ5JXOA5YYDBC2Y9XFHFq0gqp0BShBlRMo-d9XPYrktiPT2JKZb5PJKlenPVcsU1-FISnrdGPD0cb9jGLFB5J1scyBgiyU/s320/JOHN%20DICKSON%20CARR.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/carr.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--gardner",
+      "titulo": "Erle Stanley Gardner",
+      "categoria": "autores",
+      "autor_mc": "gardner",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbvlgo-RjUO9QADBLMMiUUeZ7bdCL0n-SutYHhGYDZglVbEu-QmkzQoSY7cI7fNe3tIP1BTRF-9EWfBNemQq1mDP5fYJjWZLA5AHOhQIWXP0-golB1sSx7My-GhjQOuBv1-6DqIJivu_QtJ1cfxARYnI_gvk9sAuOFK6Uvq1XcFIMcnASUpA-tbnJNBTI/s320/erle%20stanley%20gardner.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/gardner.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--cain",
+      "titulo": "James M. Cain",
+      "categoria": "autores",
+      "autor_mc": "cain",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7bMTA6seOnnvE6R_Rfh424nc5FPrpWnmjbQ-3vjI9BwpKraRflsFLJ2qPcZNtgUcIQ3jws4Y34fSFxEitOC2OR1-4bXESBiJrOYig5BNG10wGdKTTETJ-8T58yxdM00q0FVFKv4sXgolT3vhyrzH0U-dz5EwHO1Hd1NlE2OP3SJB2V-us2PdX7aek9qs/s320/James%20M.%20Cain.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/cain.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--woolrich",
+      "titulo": "Cornell Woolrich",
+      "categoria": "autores",
+      "autor_mc": "woolrich",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEVlXWpQIrooBUTORVJ6BII1QKikBcE7-Q5T9_8Arpvx0A9wXAxJ6MAxMghxFXjLu2uxJ10bYmJduY-7_yqd3HO8E475g45R14JOjsY6JWCxhasWjtmBjHDvcjUPPbMZZARbKHPlX1whblC5jAw0Dg4aMA2Md0CcVytaeifgl_1W-bxC0YBNbyARxpGNQ/s320/Cornell-woolrich.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/woolrich.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--ross-macdonald",
+      "titulo": "Ross Macdonald",
+      "categoria": "autores",
+      "autor_mc": "ross-macdonald",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEKgUm5Ai5k6I-i4Q2q45RMrt9vDqL7aHEIB4qCJDdyx0HwKmqIAV9gDQ8BKcP53DcViswuoGIvur3NNpg0HDbmz-9oNUD9DO-sPBBzuqIuIHPL0R8nEyWpBPtuBgeOAifsBsui8JPzScesVLT1m3obrKEOFcMwFVvloYY5bzC0uZi5QuD9Wvp4Fb6MAE/s320/Ross%20Macdonald.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/ross-macdonald.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--mccoy",
+      "titulo": "Horace McCoy",
+      "categoria": "autores",
+      "autor_mc": "mccoy",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2Azu4FfVZAnNyKQn_R_VMRlBPZL5b2dYew58v746WdC3_0-kDLOT2SHT4xy6KXlmhNi8nCRNsXpppz-C_etFExjSMT_oFA1mDhqbLG_4zvVxdRW2sJDaB4jSjKG_hPfQNkriaB2pJiAIBZWxwguOiIh7QamjiO56vF99JavzN7N0wTYIKZDQYC_xUYZM/s320/horace%20mccoy.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/mccoy.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--marsh",
+      "titulo": "Ngaio Marsh",
+      "categoria": "autores",
+      "autor_mc": "marsh",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKcWUAuZejBfETtb4TYZd9_V5ddV2EZXLp9JZfwOCoPv0-zvU_T0ISo9sv6oGYRqhbjifMOqioOr8EQiIncSG0UvrV2jsujEhr04fcipYFzTNFLM8UTFu3bbgtzmK_M9UcexDRGg51NESOzSQ1EvjnwWcEwPdmDDLldv0-ctL2sAoR3MZIIqbeXim2AJo/s320/DOROTHY%20L.%20SAYERS.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/marsh.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--dorothy-hughes",
+      "titulo": "Dorothy B. Hughes",
+      "categoria": "autores",
+      "autor_mc": "dorothy-hughes",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX2AYksxHiXXdAxCOJA6xW0uttJHE5eJ6Gopyx_SKl-JXw-epebsbhjU1bLKg-uhQ08m08KhwcarTpVSAJ6y9o5Wbw7AjMQlOVEvFaEDmxXtqZnUPsTWBHKzUABeMTT5IFHYpyF3O5ungPgh5Z9kczkp5bS48HTcL1NCL8eo0SgdoSOa17NF8DC56YH0M/s320/dorothybhughes.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/dorothy-hughes.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--highsmith",
+      "titulo": "Patricia Highsmith",
+      "categoria": "autores",
+      "autor_mc": "highsmith",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1_6doAmvFRHPoYMUz6o4ZgZKRsTPzX3T6qgN9jcW5XB63e59zehSwAoD0yqz5wNj9eivUEVxe0Ivf0LJBwiCwp49vHfvHxLnerQluWprmzaLC925sKuGugWOVi8FfEFunJpDKITBw3-o0Z4EeJ3rU2lajhvWi9jq_49bPLyeVnR3L-fIH4H4kOPb3l1M/s320/Patricia%20HIGHSMITH.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/highsmith.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--mcbain",
+      "titulo": "Ed McBain",
+      "categoria": "autores",
+      "autor_mc": "mcbain",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjworvN7b5ssjiJiMePLWkqCix9gz-OKgi9ciPK7ecmKG2cIdOcJ9-8BAUGDeUK9QOu0RVMsesrvdhyphenhyphen0R16p75LDW37gVGrv-5DFRcyq7aSuEq4GBv8rdzPxi2rWHsyberzAA-jJNdn3C3VkrEC6lmwJMDGADF6N9dsQvNH53qbF4zVIT63_uK2Y3YW9h8/s320/Ed-McBain.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/mcbain.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--pd-james",
+      "titulo": "P. D. James",
+      "categoria": "autores",
+      "autor_mc": "pd-james",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk77rVIud9p8ghjvxXS737KS65yXl_SHDApUct0yi7jqoHXL7Sp0ZI9VowmRgz1N6kFZcWxpxDHS1lOfQBJvOKm4ZjkNNRaI3V31ihz2K27npDfF-Y2ZHAD6259A6mt0SOKAaNdhfaFBQp3wxRzltV20jGheSe-U3UcO2d1PIqxYDKxo9olafhod47PoI/s320/pdjames.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/pd-james.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--sjowall-wahloo",
+      "titulo": "Maj Sjöwall y Per Wahlöö",
+      "categoria": "autores",
+      "autor_mc": "sjowall-wahloo",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFw3grHaM-chOSF7TfJ6uheGKB6t0rW6-TBqP8W33Hku6UhFPIOtfVPvtrsPWjxryhNY74wU-ls4THanwCa_Pyti3IVXxp2fQ51j6tmGvHEBZtrB1Z2dy0xno_m1-KqnFjU9bzHNVW58rQ78imgla3re1pspynReL6kfj7j_eW9WeWsPTUGKeUy5_93bU/s320/sjowall-wahloo.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/sjowall-wahloo.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--vazquez-montalban",
+      "titulo": "Manuel Vázquez Montalbán",
+      "categoria": "autores",
+      "autor_mc": "vazquez-montalban",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8u9KKA70Ib22lrzKLkGq3hVmXDkurr9AGMbIZcl3yY1WzaKB8-XEd5g4r5HC4oxqTZENckKZY4N8mAhyphenhypheneVKkTQo6WgRtpZw7D8UDEyxJjoWW01M65EfRxsceJNlDzqAWKcSxsYxdaJBh35FlCiM3KSegBpPXT4LQS-e7Bbyg8a-DBW5Drrlbx2BxbyE8/s320/Vazquez%20montalban.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/vazquez-montalban.json"
+      },
+      "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "autores--himes",
+      "titulo": "Chester Himes",
+      "categoria": "autores",
+      "autor_mc": "himes",
+      "url_origen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWs7c01Ri-pJBedpMW37mpVpVUv3BxyojDYtnh5h_Qch6-CNYSBlpaWcbQwT5Wj508tHxV9guKYs_RhiT0h4Ow0f6EV9TWYGQQdYJvjzOT3mn_-Y18eh-PgbIisJDoHXpGew1N5CmamO6Qcsb3YLiOxNarHZxzK4h6Ge8brVQdEmMYQa6_yt89hjpsYps/s320/chesterhimes.jpg",
+      "estado": "referencia_externa",
+      "usos": [
+        "MAESTROS DEL CRIMEN"
+      ],
+      "fuente": {
+        "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+        "archivo": "mc-indice.json",
+        "ficha": "fichas/himes.json"
+      },
+      "derechos": "pendiente de documentar"
     }
-  ]
+  ],
+  "fuente_maestros": {
+    "repositorio": "davidrubiosanchez76-bot/maestros-del-crimen",
+    "archivo": "mc-indice.json",
+    "version": "2026-11-27-lorenzo-silva-personajes-depurados-v2",
+    "sha": "0db80d4a32bd1fe9f543d33d42bdb42d980cca30"
+  },
+  "pendientes_autores": [
+    {
+      "id": "banville",
+      "nombre": "John Banville",
+      "ficha": "fichas/banville.json"
+    },
+    {
+      "id": "rendell",
+      "nombre": "Ruth Rendell",
+      "ficha": "fichas/rendell.json"
+    },
+    {
+      "id": "taibo-ii",
+      "nombre": "Paco Ignacio Taibo II",
+      "ficha": "fichas/taibo-ii.json"
+    },
+    {
+      "id": "higgins",
+      "nombre": "George V. Higgins",
+      "ficha": "fichas/higgins.json"
+    },
+    {
+      "id": "ellroy",
+      "nombre": "James Ellroy",
+      "ficha": "fichas/ellroy.json"
+    },
+    {
+      "id": "paretsky",
+      "nombre": "Sara Paretsky",
+      "ficha": "fichas/paretsky.json"
+    },
+    {
+      "id": "mosley",
+      "nombre": "Walter Mosley",
+      "ficha": "fichas/mosley.json"
+    },
+    {
+      "id": "malet",
+      "nombre": "Léo Malet",
+      "ficha": "fichas/malet.json"
+    },
+    {
+      "id": "durrenmatt",
+      "nombre": "Friedrich Dürrenmatt",
+      "ficha": "fichas/durrenmatt.json"
+    },
+    {
+      "id": "leonard",
+      "nombre": "Elmore Leonard",
+      "ficha": "fichas/leonard.json"
+    },
+    {
+      "id": "gonzalez-ledesma",
+      "nombre": "Francisco González Ledesma",
+      "ficha": "fichas/gonzalez-ledesma.json"
+    },
+    {
+      "id": "stout",
+      "nombre": "Rex Stout",
+      "ficha": "fichas/stout.json"
+    },
+    {
+      "id": "bramah",
+      "nombre": "Ernest Bramah",
+      "ficha": "fichas/bramah.json"
+    },
+    {
+      "id": "burnett",
+      "nombre": "W. R. Burnett",
+      "ficha": "fichas/burnett.json"
+    },
+    {
+      "id": "ard",
+      "nombre": "William Ard",
+      "ficha": "fichas/ard.json"
+    },
+    {
+      "id": "mcgivern",
+      "nombre": "William P. McGivern",
+      "ficha": "fichas/mcgivern.json"
+    },
+    {
+      "id": "matsumoto-seicho",
+      "nombre": "Seichō Matsumoto",
+      "ficha": "fichas/matsumoto-seicho.json"
+    },
+    {
+      "id": "wade-miller",
+      "nombre": "Wade Miller",
+      "ficha": "fichas/wade-miller.json"
+    },
+    {
+      "id": "curtiss",
+      "nombre": "Ursula Curtiss",
+      "ficha": "fichas/curtiss.json"
+    },
+    {
+      "id": "walsh-thomas",
+      "nombre": "Thomas Walsh",
+      "ficha": "fichas/walsh-thomas.json"
+    },
+    {
+      "id": "the-gordons",
+      "nombre": "The Gordons",
+      "ficha": "fichas/the-gordons.json"
+    },
+    {
+      "id": "grafton",
+      "nombre": "Sue Grafton",
+      "ficha": "fichas/grafton.json"
+    },
+    {
+      "id": "isaka",
+      "nombre": "Kōtarō Isaka",
+      "ficha": "fichas/isaka.json"
+    },
+    {
+      "id": "behm",
+      "nombre": "Marc Behm",
+      "ficha": "fichas/behm.json"
+    },
+    {
+      "id": "kaminsky",
+      "nombre": "Stuart M. Kaminsky",
+      "ficha": "fichas/kaminsky.json"
+    },
+    {
+      "id": "ravelo",
+      "nombre": "Alexis Ravelo",
+      "ficha": "fichas/ravelo.json"
+    },
+    {
+      "id": "lorenzo-silva",
+      "nombre": "Lorenzo Silva",
+      "ficha": "fichas/lorenzo-silva.json"
+    }
+  ],
+  "duplicidades_url": [],
+  "nota": "Referencias externas inventariadas sin descarga ni verificación visual; coincidencias por URL normalizada, no por contenido binario. Los retratos y las ilustraciones de un mismo sujeto pueden ser distintos."
 }
