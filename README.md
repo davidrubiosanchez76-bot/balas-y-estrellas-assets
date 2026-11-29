@@ -1,24 +1,23 @@
 # Archivo gráfico de BALAS Y ESTRELLAS
 
-Repositorio central de recursos visuales del blog. La colección inicial preparada a partir del XML V8 contiene 15 WebP extraídos sin recompresión y 21 referencias externas de personajes de recomendaciones. La carga de los archivos está pendiente.
+Inventario inicial: 15 imágenes WebP alojadas sin recompresión y verificadas con el identificador Git del archivo original; 21 referencias externas del motor de recomendaciones, todavía alojadas en Blogger. Derechos y procedencias pendientes de documentación; no se concede licencia general sobre imágenes de terceros.
 
-## Organización prevista
+## Estructura
 
-- `identidad/`: logotipos y cabeceras.
-- `portada/`: ilustraciones de secciones.
-- `personajes-noir/`: personajes de recomendaciones.
-- `recursos-editoriales/`: recursos gráficos comunes.
+- `identidad/`: cabecera.
+- `portada/`: ilustraciones y rótulos.
+- `personajes-noir/`: avatar heredado y futuras incorporaciones.
+- `recursos-editoriales/`: Enrédate.
 - `articulos/`: ilustraciones específicas.
-- `autores/`, `personajes-literarios/`, `generos/`, `gadgets/`, `redes-sociales/`: futuras colecciones.
-- `indice-imagenes.json`: inventario de recursos, procedencia, dimensiones, usos y derechos.
-- `catalogo.html`: navegador visual del inventario.
+- `indice-imagenes.json`: inventario de recursos, dimensiones, huellas SHA-256 y usos.
+- `catalogo.html`: catálogo visual descargable; se puede abrir localmente.
+
+Las imágenes se pueden consultar por `https://raw.githubusercontent.com/davidrubiosanchez76-bot/balas-y-estrellas-assets/main/` seguido de la ruta. No hace falta habilitar GitHub Pages. Alternativa: jsDelivr, pendiente de comprobar.
 
 ## Protocolo
 
-1. Conservar los originales y sus identificadores; evitar duplicados mediante SHA-256.
-2. Documentar procedencia y derechos de uso antes de publicar o redistribuir imágenes.
-3. Verificar URLs, MIME y visualización tras habilitar el alojamiento.
-4. Migrar las referencias del blog por grupos, con copia de seguridad y pruebas en ordenador y móvil.
-5. No modificar la plantilla base V8 hasta validar el alojamiento.
-
-La disponibilidad pública de un archivo no equivale a una licencia de reutilización. No se concede licencia general sobre imágenes de terceros.
+1. Conservar originales y evitar duplicados por SHA-256.
+2. Registrar procedencia y derechos de uso antes de nuevas redistribuciones.
+3. Verificar URL, MIME y visualización antes de sustituir referencias en Blogger.
+4. Migrar por grupos con copia de seguridad y pruebas en ordenador y móvil.
+5. Mantener la plantilla V8 sin cambios hasta validar el alojamiento.
