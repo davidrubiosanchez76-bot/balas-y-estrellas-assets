@@ -1548,6 +1548,29 @@
         "archivo": "assets/generos/espias.svg"
       },
       "derechos": "pendiente de documentar"
+    },
+    {
+      "id": "personajes-noir--spirit",
+      "titulo": "Detective enmascarado — homenaje a The Spirit",
+      "categoria": "personajes-noir",
+      "clave_recomendaciones": "spirit",
+      "archivo": "personajes-noir/the-spirit-noir.webp",
+      "estado": "alojado",
+      "formato": "webp",
+      "ancho": 480,
+      "alto": 480,
+      "bytes": 31916,
+      "sha256": "4e35d27d0844120a5ea3b93dc8f127fdf49157e45f0c921aaa73c754852364cc",
+      "usos": [
+        "A LO MEJOR ESTO TE INTERESA"
+      ],
+      "secciones": [
+        "tinta",
+        "cine",
+        "otros"
+      ],
+      "procedencia": "Ilustración original generada con IA (personaje disfrazado de detective de cómic noir)",
+      "derechos": "Revisar derechos del personaje The Spirit antes de su uso público; no constituye licencia sobre el diseño original."
     }
   ],
   "fuente_maestros": {
